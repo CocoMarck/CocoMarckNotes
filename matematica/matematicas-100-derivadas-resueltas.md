@@ -1269,12 +1269,22 @@ x \cdot ln(sen(x)) =
 ```math
 [ln(y)]' = [x \cdot ln(sen(x))]';
 \frac{1}{y} \cdot y' = 
-x \cdot [ln(sen(x))]' \cdot ln(sen(x)) \cdot x'
+x \cdot [ln(sen(x))]' + ln(sen(x)) \cdot x'
+```
+Utilizamos la regla del producto, y la regla de la cadena. 
+```math
+\frac{1}{y} \cdot y' =
+x \cdot [\frac{1}{sen(x)} \cdot cos(x)] + ln(sen(x)) \cdot 1
 ```
 ```math
-\text{= }
-x \cdot [\frac{1}{sen(x)} \cdot cos(x)] \cdot ln(sen(x)) \cdot 1
+\frac{y}{1} \cdot \frac{1}{y} \cdot y' = 
+x \cdot [\frac{1}{sen(x)} \cdot cos(x)] + ln(sen(x)) \cdot \frac{y}{1}
 ```
+```math
+y' = 
+x \cdot [\frac{1}{sen(x)} \cdot cos(x)] + ln(sen(x)) \cdot \frac{y}{1}
+```
+Ahora despejamos $y'$ utilizando la propiedad de la igualdad.
 
 #### Contexto de soluciones
 ```math
