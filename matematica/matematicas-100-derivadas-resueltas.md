@@ -1274,17 +1274,25 @@ x \cdot [ln(sen(x))]' + ln(sen(x)) \cdot x'
 Utilizamos la regla del producto, y la regla de la cadena. 
 ```math
 \frac{1}{y} \cdot y' =
-x \cdot [\frac{1}{sen(x)} \cdot cos(x)] + ln(sen(x)) \cdot 1
+x \cdot cotg(x) + ln(sen(x)) \cdot 1
 ```
 ```math
 \frac{y}{1} \cdot \frac{1}{y} \cdot y' = 
-x \cdot [\frac{1}{sen(x)} \cdot cos(x)] + ln(sen(x)) \cdot \frac{y}{1}
+[ x \cdot cotg(x) + ln(sen(x)) ] \cdot \frac{y}{1}
 ```
 ```math
 y' = 
-x \cdot [\frac{1}{sen(x)} \cdot cos(x)] + ln(sen(x)) \cdot \frac{y}{1}
+[ x \cdot cotg(x) + ln(sen(x)) ] \cdot y
 ```
 Ahora despejamos $y'$ utilizando la propiedad de la igualdad.
+
+```math
+\text{= }
+( x \cdot cotg(x) + ln(sen(x)) ) \cdot [sen(x)]^2
+```
+Recuerda lo que vale y.
+
+Resultado: La derivada de "y" es x por cotangente de "x" mas logaritmo neperiano de "x", por seno de "x", al cuadrado.
 
 #### Contexto de soluciones
 ```math
@@ -1294,7 +1302,9 @@ x' = x^{1-1} = 1; y' = 1
 ```math
 ln(sen(x))' = 
 \frac{1}{sen(x)} \cdot sen(x)' =
-\frac{1}{sen(x)} \cdot cos(x)
+\frac{1}{sen(x)} \cdot cos(x)  =
+\frac{cos(x)}{sen(x)}  =
+cotg(x)
 ```
 
 #### Reglas aplicadas
@@ -1309,3 +1319,4 @@ ln(sen(x))' =
     $ln(x) = \dfrac{1}{x}$
 - Recuerda la **propiedad de la potencia**. Esta regla dice que el exponente del argumento de un logaritmo puede "bajar" a multiplicar el logaritmo completo.
     - $log_b(M^k) = k \cdot log_b(M)$
+- $\dfrac{cos(x)}{sen(x)} = cotg(x)$
