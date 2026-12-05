@@ -1328,7 +1328,7 @@ cotg(x)
 y = a^{x^2}
 ```
 
-¿Como carambas derivamos esto?. Pues mira "y" prima es igual a "a" elevado a "x" elevada al cuadrado, por derivada de "a" que es; logaritmo neperiano de "a", por la derivada de "x" al cuadrado, que es; dos "x". Utilizamos la regla de derivación de una función base a.
+¿Como carambas derivamos esto?. Pues mira "y" prima es igual a "a" elevado a "x" elevada al cuadrado, por logaritmo neperiano de "a", por la derivada de "x" al cuadrado, que es; dos "x". Es decir; utilizamos la regla de derivación de una función base a. 
 ```math
 y' = a^{x^2} \cdot ln(a) \cdot (x^2)' = 
 a^{x^2} \cdot ln(a) \cdot 2x
@@ -1339,7 +1339,5 @@ Listo este es el resultado.
 ### Reglas aplicadas
 - **Regla de derivación de función exponencial base $a$**:
     $(a^u)' = a^u \cdot ln(a) \cdot u'$
-- **Regla de la cadena**:
-    $y = f(g(x)) {\text{; }} y' = f'[g(x)] \cdot g'(x)$
 - **Regla de la potencia**:
     $y = ax^b \text{; } y' = a \cdot bx^{b-1}$
