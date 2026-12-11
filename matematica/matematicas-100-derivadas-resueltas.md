@@ -1336,8 +1336,59 @@ a^{x^2} \cdot ln(a) \cdot 2x
 
 Listo este es el resultado.
 
-### Reglas aplicadas
+#### Reglas aplicadas
 - **Regla de derivación de función exponencial base $a$**:
     $(a^u)' = a^u \cdot ln(a) \cdot u'$
 - **Regla de la potencia**:
     $y = ax^b \text{; } y' = a \cdot bx^{b-1}$
+
+---
+## Ejercicio 97
+```math
+y = \frac{sen(x)}{2 \cdot cos^2(x)}
+```
+```math
+y' = \frac{
+    sen(x)' \cdot [2 \cdot cos^2(x)] -sen(x) \cdot [2 \cdot cos^2(x)]'}{
+        [2 \cdot cos^2(x)]^2 }
+```
+```math
+\text{= }
+\frac{
+    cos(x) \cdot [2 \cdot cos^2(x)] 
+    -sen(x) \cdot 2 \cdot [2 \cdot cos(x) \cdot -sen(x)]}{
+        [2 \cdot cos^2(x)]^2 }
+```
+
+#### Contexto de soluciones
+```math
+[cos^2(x)]' = 2 \cdot cos(x)^{2-1} \cdot [cos(x)]' = 
+2 \cdot cos(x) \cdot -sen(x)
+```
+```math
+[2 \cdot cos^2(x)]' = 2 \cdot [cos^2(x)]' =
+2 \cdot [2 \cdot cos(x) \cdot -sen(x)]
+```
+
+#### Reglas aplicadas
+- **Regla la derivada de un cociente**: La derivada de un cociente tipo $f(x) : g(x)$, es; La “derivada del numerador” por el “denominador”, menos el “numerador”, por el “denominador derivado”. Esto dividido entre; el “denominador al cuadrado”.
+```math
+\frac{d}{dx} [\frac{f(x)}{g(x)}] = 
+\frac{ 
+    f'(x) \cdot g(x) -f(x) \cdot g'(x) 
+}{ [g(x)]^2 }
+```
+
+- **Regla del producto**: $x \cdot y = x \cdot y' + y \cdot x'$
+
+- **La derivada de una constante es cero.**
+
+- **La regla del múltiplo constante**.
+
+- **Como derivar seno**: 
+    $(sen{x})' = cos{x}$
+
+- **Regla de la cadena**:
+    $y = f(g(x)) {\text{; }} y' = f'[g(x)] \cdot g'(x)$
+
+- **La derivada del coseno es igual a menos seno**: $[cos(x)]' = -sen(x)$ 
