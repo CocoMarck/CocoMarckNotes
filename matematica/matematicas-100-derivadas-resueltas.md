@@ -1357,18 +1357,55 @@ y' = \frac{
 \frac{
     cos(x) \cdot [2 \cdot cos^2(x)] 
     -sen(x) \cdot 2 \cdot [2 \cdot cos(x) \cdot -sen(x)]}{
-        [2 \cdot cos^2(x)]^2 }
+        4 \cdot cos^4(x) }
 ```
+```math
+\text{= }
+\frac{
+    cos(x) \cdot 2  \cdot ( cos^2(x) + 2 \cdot sen^2(x) ) }{
+        2 \cdot 2 \cdot cos^3(x) \cdot cos(x)} =
+\frac{
+    cos^2(x) + 2 \cdot sen^2(x) }{
+        2 \cdot cos^3(x)}
+```
+Simplificamos. Recordamos $sen^2(x) + cos^2(x) = 1$
 
 #### Contexto de soluciones
+- Contexto 1
 ```math
 [cos^2(x)]' = 2 \cdot cos(x)^{2-1} \cdot [cos(x)]' = 
 2 \cdot cos(x) \cdot -sen(x)
 ```
+
+- Contexto 2
 ```math
 [2 \cdot cos^2(x)]' = 2 \cdot [cos^2(x)]' =
 2 \cdot [2 \cdot cos(x) \cdot -sen(x)]
 ```
+
+- Contexto 3
+```math
+cos(x) \cdot [2 \cdot cos^2(x)] -sen(x) \cdot 2 \cdot [2 \cdot cos(x) \cdot -sen(x)]
+```
+```math
+\text{= }
+[2 \cdot cos(x) \cdot cos^2(x)] + [-sen(x) \cdot -sen(x) \cdot 2 \cdot 2 \cdot cos(x)]
+```
+```math
+\text{= }
+[2 \cdot cos^3(x)] + [sen^2(x) \cdot 4 \cdot cos(x)] =
+[2 \cdot cos^3(x)] + [4 \cdot sen^2(x) \cdot cos(x)]
+```
+
+4. Contexto
+```math
+[2 \cdot cos^2(x) \cdot cos(x)] + [2 \cdot 2 \cdot sen^2(x) \cdot cos(x)] =
+```
+```math
+\text{= }
+cos(x) \cdot 2 \cdot ( cos^2(x) + 2 \cdot sen^2(x) )
+```
+Sacamos factor común al coseno y al dos.
 
 #### Reglas aplicadas
 - **Regla la derivada de un cociente**: La derivada de un cociente tipo $f(x) : g(x)$, es; La “derivada del numerador” por el “denominador”, menos el “numerador”, por el “denominador derivado”. Esto dividido entre; el “denominador al cuadrado”.
@@ -1392,3 +1429,5 @@ y' = \frac{
     $y = f(g(x)) {\text{; }} y' = f'[g(x)] \cdot g'(x)$
 
 - **La derivada del coseno es igual a menos seno**: $[cos(x)]' = -sen(x)$ 
+
+- $sen^2(x) + cos^2(x) = 1$
