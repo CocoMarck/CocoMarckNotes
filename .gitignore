@@ -12,3 +12,6 @@ spooles.out
 *.odt
 *.html
 *.pdf
+
+# Compilados
+*.jar
