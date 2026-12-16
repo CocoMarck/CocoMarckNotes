@@ -1,0 +1,4 @@
+<!-- Tapa (opcional): acrílico traslúcido, 45 x 51 cm (Base.x+2, Base.y+2) -->
+<svg xmlns="http://www.w3.org/2000/svg" width="45" height="51">
+    <rect x="0" y="0" width="45" height="51" fill="skyblue" />
+</svg>

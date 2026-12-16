@@ -1,0 +1,7 @@
+<!-- MaderaFlacaBase: 43 x 49 cm. Base donde va la placa ATX (rotada 90°) -->
+<svg xmlns="http://www.w3.org/2000/svg" width="43" height="49">
+    <!-- Base de madera flaca -->
+    <rect x="0" y="0" width="43" height="49" fill="yellow" />
+    <!-- Placa ATX rotada (24.4 x 30.5) colocada en origen -->
+    <rect x="0" y="0" width="24" height="30" fill="green" />
+</svg>

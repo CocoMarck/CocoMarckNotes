@@ -1,0 +1,11 @@
+<!-- Madera con patas + SoporteLocoTipo1 (arriba/abajo) y SoporteLocoTipo2 (laterales) -->
+<svg xmlns="http://www.w3.org/2000/svg" width="43" height="17">
+    <!-- Madera flaca base de la pieza -->
+    <rect x="0" y="0" width="43" height="17" fill="yellow"/>
+    <!-- SoporteLocoTipo1 superior/inferior -->
+    <rect x="0" y="0" width="43" height="4" fill="rgb(127, 127, 0)"/>
+    <rect x="0" y="13" width="43" height="4" fill="rgb(127, 127, 0)"/>
+    <!-- SoporteLocoTipo2 laterales -->
+    <rect x="0" y="4" width="4" height="9" fill="rgb(63, 63, 0)"/>
+    <rect x="39" y="4" width="4" height="9" fill="rgb(63, 63, 0)"/>
+</svg>

@@ -1,0 +1,32 @@
+<!-- Vista de armado general (ilustrativa, piezas acomodadas en 2D) -->
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="90">
+    <!-- Techo (arriba) con soportes -->
+    <rect x="0" y="0" width="43" height="17" fill="yellow"/>
+    <rect x="0" y="0" width="43" height="4" fill="rgb(127, 127, 0)"/>
+    <rect x="0" y="13" width="43" height="4" fill="rgb(127, 127, 0)"/>
+    <rect x="0" y="4" width="4" height="9" fill="rgb(63, 63, 0)"/>
+    <rect x="39" y="4" width="4" height="9" fill="rgb(63, 63, 0)"/>
+    <!-- Base (centro) con soportes de placa y huecos de cablerio -->
+    <rect x="0" y="17" width="43" height="49" fill="yellow" />
+    <rect x="0" y="17" width="4" height="4" fill="brown" />
+    <rect x="20" y="17" width="4" height="4" fill="brown" />
+    <rect x="0" y="30" width="4" height="4" fill="brown" />
+    <rect x="20" y="30" width="4" height="4" fill="brown" />
+    <rect x="0" y="43" width="4" height="4" fill="brown" />
+    <rect x="20" y="43" width="4" height="4" fill="brown" />
+    <rect x="30" y="22" width="8" height="4" fill="blue" />
+    <rect x="30" y="30" width="8" height="4" fill="blue" />
+    <rect x="30" y="38" width="8" height="4" fill="blue" />
+    <!-- Frontal (derecha) -->
+    <rect x="43" y="16" width="17" height="51" fill="yellow"/>
+    <!-- Piso con patas (abajo) -->
+    <rect x="0" y="66" width="43" height="17" fill="yellow"/>
+    <rect x="0" y="66" width="43" height="4" fill="rgb(127, 127, 0)"/>
+    <rect x="0" y="79" width="43" height="4" fill="rgb(127, 127, 0)"/>
+    <rect x="0" y="70" width="4" height="9" fill="rgb(63, 63, 0)"/>
+    <rect x="39" y="70" width="4" height="9" fill="rgb(63, 63, 0)"/>
+    <rect x="0" y="66" width="4" height="4" fill="rgb(31, 31, 0)"/>
+    <rect x="0" y="79" width="4" height="4" fill="rgb(31, 31, 0)"/>
+    <rect x="39" y="66" width="4" height="4" fill="rgb(31, 31, 0)"/>
+    <rect x="39" y="79" width="4" height="4" fill="rgb(31, 31, 0)"/>
+</svg>

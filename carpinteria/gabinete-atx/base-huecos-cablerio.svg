@@ -1,0 +1,16 @@
+<!-- Base con soportes de placa y 3 huecos para cablerio (8x4) -->
+<svg xmlns="http://www.w3.org/2000/svg" width="43" height="49">
+    <!-- Base de madera flaca -->
+    <rect x="0" y="0" width="43" height="49" fill="yellow" />
+    <!-- Soportes para placa base (6 piezas de 4x4) -->
+    <rect x="0" y="0" width="4" height="4" fill="rgb(64, 64, 0)" />
+    <rect x="20" y="0" width="4" height="4" fill="rgb(64, 64, 0)" />
+    <rect x="0" y="11" width="4" height="4" fill="rgb(64, 64, 0)" />
+    <rect x="20" y="11" width="4" height="4" fill="rgb(64, 64, 0)" />
+    <rect x="0" y="26" width="4" height="4" fill="rgb(64, 64, 0)" />
+    <rect x="20" y="26" width="4" height="4" fill="rgb(64, 64, 0)" />
+    <!-- Huecos para cablerio -->
+    <rect x="30" y="4" width="8" height="4" fill="blue" />
+    <rect x="30" y="12" width="8" height="4" fill="blue" />
+    <rect x="30" y="20" width="8" height="4" fill="blue" />
+</svg>

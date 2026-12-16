@@ -34,12 +34,12 @@
 - MaderaFlacaBase `Vector2D`:
 
     ```math
-    round(ATX.y \cdot 1.75, ATX.x + FuenteDePoder.x \cdot 1.1) 
+    round(ATX.y \cdot 1.75, ATX.x + FuenteDePoder.z \cdot 1.2) 
     ```
     ```math
     \text{= }
-    round(24.4 \cdot 1.75, 30.5 + 8.6 \cdot 1.2) =
-    43, 41
+    round(24.4 \cdot 1.75, 30.5 + 15 \cdot 1.2) =
+    43, 49
     ```
 
     > El valor esta redondeado para no batallar.
@@ -47,11 +47,8 @@
     Rotaremos 90 grados la placa. Los dispositivos, puertos. Deberán estar al aire.
 
     Imagen ilustrativa:
-    
-    <svg xmlns="http://www.w3.org/2000/svg" width="43" height="41">
-        <rect x="0" y="0" width="43" height="41" fill="yellow" />
-        <rect x="0" y="0" width="24" height="30" fill="green" />
-    </svg>
+
+    ![Base](gabinete-atx/base.svg)
 
 #### Soportes para placa base
 Haremos 6 maderas gruesas de `Vector2D`: $4x4cm$. Si puedes de menos size mejor, eso si, tiene que caber el tornillo.
@@ -63,31 +60,17 @@ En cada hueco, ponemos los soportes de la placa base, con tornillos tipo 2.
 
 Imagen ilustrativa:
 
-<svg xmlns="http://www.w3.org/2000/svg" width="43" height="41">
-    <rect x="0" y="0" width="43" height="41" fill="yellow" />
-    <rect x="0" y="0" width="4" height="4" fill="rgb(64, 64, 0)" />
-    <rect x="20" y="0" width="4" height="4" fill="rgb(64, 64, 0)" />
-    <rect x="0" y="11" width="4" height="4" fill="rgb(64, 64, 0)" />
-    <rect x="20" y="11" width="4" height="4" fill="rgb(64, 64, 0)" />
-    <rect x="0" y="26" width="4" height="4" fill="rgb(64, 64, 0)" />
-    <rect x="20" y="26" width="4" height="4" fill="rgb(64, 64, 0)" />
-</svg>
+![Base con soportes para placa](gabinete-atx/base-soportes-placa.svg)
 
 #### Soporte estructural de la base
 - Dos madera gruesa `Vector2D`: $(43-8), 4 = 35, 4$
-- Dos madera gruesa `Vector2D`: $4, 41$
+- Dos madera gruesa `Vector2D`: $4, 49$
 
 Los las maderas alrededor de la base, cara opuesta donde están los soportes.
 
 Imagen ilustrativa, como se ve la cara opuesta:
 
-<svg xmlns="http://www.w3.org/2000/svg" width="43" height="41">
-    <rect x="0" y="0" width="43" height="41" fill="yellow" />
-    <rect x="0" y="0" width="4" height="41" fill="rgb(128, 128, 0)" />
-    <rect x="39" y="0" width="4" height="41" fill="rgb(128, 128, 0)" />
-    <rect x="4" y="0" width="35" height="4" fill="rgb(64, 64, 0)" />
-    <rect x="4" y="37" width="35" height="4" fill="rgb(64, 64, 0)" />
-</svg>
+![Base soporte estructural](gabinete-atx/base-soporte-estructural.svg)
 
 ### Espacio huecos para cablerio
 Tres huecos de `Vector2` $8, 4$. En posiciones `Vector2D`:
@@ -97,18 +80,7 @@ Tres huecos de `Vector2` $8, 4$. En posiciones `Vector2D`:
 
 Imagen ilustrativa:
 
-<svg xmlns="http://www.w3.org/2000/svg" width="43" height="41">
-    <rect x="0" y="0" width="43" height="41" fill="yellow" />
-    <rect x="0" y="0" width="4" height="4" fill="rgb(64, 64, 0)" />
-    <rect x="20" y="0" width="4" height="4" fill="rgb(64, 64, 0)" />
-    <rect x="0" y="11" width="4" height="4" fill="rgb(64, 64, 0)" />
-    <rect x="20" y="11" width="4" height="4" fill="rgb(64, 64, 0)" />
-    <rect x="0" y="26" width="4" height="4" fill="rgb(64, 64, 0)" />
-    <rect x="20" y="26" width="4" height="4" fill="rgb(64, 64, 0)" />
-    <rect x="30" y="4" width="8" height="4" fill="blue" />
-    <rect x="30" y="12" width="8" height="4" fill="blue" />
-    <rect x="30" y="20" width="8" height="4" fill="blue" />
-</svg>
+![Base con huecos para cablerio](gabinete-atx/base-huecos-cablerio.svg)
 
 ---
 
@@ -119,9 +91,7 @@ Imagen ilustrativa:
 
 Imagen ilustrativa:
 
-<svg xmlns="http://www.w3.org/2000/svg" width="43" height="4">
-    <rect x="0" y="0" width="43" height="4" fill="yellow"/>
-</svg>
+![SoporteLocoTipo1](gabinete-atx/soporte-loco-tipo1.svg)
 
 #### SoporteLocoTipo2
 - Madera gruesa.
@@ -129,9 +99,7 @@ Imagen ilustrativa:
 
 Imagen ilustrativa:
 
-<svg xmlns="http://www.w3.org/2000/svg" width="9" height="4">
-    <rect x="0" y="0" width="9" height="4" fill="yellow"/>
-</svg>
+![SoporteLocoTipo2](gabinete-atx/soporte-loco-tipo2.svg)
 
 ### Madera con patas
 - MaderaFlacaNeedPatas `Vector2D`:  
@@ -146,19 +114,11 @@ Imagen ilustrativa:
 
     Imagen ilustrativa:
 
-    <svg xmlns="http://www.w3.org/2000/svg" width="43" height="17">
-        <rect x="0" y="0" width="43" height="17" fill="yellow"/>
-    </svg>
+    ![Madera con patas](gabinete-atx/madera-patas.svg)
 
 Le integramos los SoporteLocoTipo1, y SoporteLocoTipo2:
 
-<svg xmlns="http://www.w3.org/2000/svg" width="43" height="17">
-    <rect x="0" y="0" width="43" height="17" fill="yellow"/>
-    <rect x="0" y="0" width="43" height="4" fill="rgb(127, 127, 0)"/>
-    <rect x="0" y="13" width="43" height="4" fill="rgb(127, 127, 0)"/>
-    <rect x="0" y="4" width="4" height="9" fill="rgb(63, 63, 0)"/>
-    <rect x="39" y="4" width="4" height="9" fill="rgb(63, 63, 0)"/>
-</svg>
+![Madera con patas y soportes](gabinete-atx/madera-patas-soportes.svg)
 
 
 #### Patas 
@@ -166,18 +126,7 @@ Le integramos los SoporteLocoTipo1, y SoporteLocoTipo2:
 
 Estas irán en las esquinas de MaderaConPatas, van encima de los soportes locos:
 
-<svg xmlns="http://www.w3.org/2000/svg" width="43" height="17">
-    <rect x="0" y="0" width="43" height="17" fill="yellow"/>
-    <rect x="0" y="0" width="4" height="4" fill="yellow"/>
-    <rect x="0" y="0" width="43" height="4" fill="rgb(127, 127, 0)"/>
-    <rect x="0" y="13" width="43" height="4" fill="rgb(127, 127, 0)"/>
-    <rect x="0" y="4" width="4" height="9" fill="rgb(63, 63, 0)"/>
-    <rect x="39" y="4" width="4" height="9" fill="rgb(63, 63, 0)"/>
-    <rect x="0" y="0" width="4" height="4" fill="rgb(31, 31, 0)"/>
-    <rect x="0" y="13" width="4" height="4" fill="rgb(31, 31, 0)"/>
-    <rect x="39" y="0" width="4" height="4" fill="rgb(31, 31, 0)"/>
-    <rect x="39" y="13" width="4" height="4" fill="rgb(31, 31, 0)"/>
-</svg>
+![Madera con patas y patas](gabinete-atx/madera-patas-patas.svg)
 
 ---
 
@@ -194,19 +143,11 @@ Estas irán en las esquinas de MaderaConPatas, van encima de los soportes locos:
 
     Imagen ilustrativa:
 
-    <svg xmlns="http://www.w3.org/2000/svg" width="43" height="17">
-        <rect x="0" y="0" width="43" height="17" fill="yellow"/>
-    </svg>
+    ![Madera techo](gabinete-atx/madera-techo.svg)
 
 Le integramos los SoporteLocoTipo1, y SoporteLocoTipo2:
 
-<svg xmlns="http://www.w3.org/2000/svg" width="43" height="17">
-    <rect x="0" y="0" width="43" height="17" fill="yellow"/>
-    <rect x="0" y="0" width="43" height="4" fill="rgb(127, 127, 0)"/>
-    <rect x="0" y="13" width="43" height="4" fill="rgb(127, 127, 0)"/>
-    <rect x="0" y="4" width="4" height="9" fill="rgb(63, 63, 0)"/>
-    <rect x="39" y="4" width="4" height="9" fill="rgb(63, 63, 0)"/>
-</svg>
+![Madera techo con soportes](gabinete-atx/madera-techo-soportes.svg)
 
 ---
 ### Madera frontal
@@ -217,15 +158,31 @@ Le integramos los SoporteLocoTipo1, y SoporteLocoTipo2:
     ```
     ```math
     \text{= }
-    17, (41+2) = 17, 43
+    17, (49+2) = 17, 51
     ```
     > El ocho es el el grosor de la tablas base.
 
     Imagen ilustrativa:
 
-    <svg xmlns="http://www.w3.org/2000/svg" width="17" height="43">
-        <rect x="0" y="0" width="17" height="43" fill="yellow"/>
-    </svg>
+    ![Madera frontal](gabinete-atx/frontal.svg)
+
+---
+
+---
+
+### Agarrador de PCI thing
+- Dos cuadradosPCI `Vector2D`: $4, 4$
+- Una flacaPCI `Verctor2D`: $4, MaderaFlacaBase.y-1 = 4, 49-1 = 4, 48$
+
+Cada cuadrado en MaderaFlacaNeedPatas, y MaderaFracaTecho De forma lateral se pone en los cuadros el flacaPCI. De tal forma que si se pone un puerto PCI, su braquet se pueda atornillar, con Pija tipo 1.
+
+
+---
+
+### Agarrador de fuente de poder
+- Dos flacaFuente `Vector2D`: $4, FuenteDePoder.z = 4, 15$
+
+Puestos con pijas tipo dos en MaderaFlacaNeedPatas de tal forma que se pueda atornillar la fuente de poder con pijas tipo 1.
 
 ---
 
@@ -234,46 +191,25 @@ Le integramos los SoporteLocoTipo1, y SoporteLocoTipo2:
 
     ```math
     MaderaFlacaBase.x + 2, MaderaFlacaBase.y + 2 = 
-    43 + 2, 41 + 2 =
-    45, 43
+    43 + 2, 49 + 2 =
+    45, 51
     ```
 
     Imagen ilustrativa:
-    
-    <svg xmlns="http://www.w3.org/2000/svg" width="43" height="41">
-        <rect x="0" y="0" width="43" height="41" fill="skyblue" />
-    </svg>
+
+    ![Tapa](gabinete-atx/tapa.svg)
 
 ---
+
 ## Armado
 
-Imagen ilustrativa
+Atornillar maderas con pijas tipo 2.
 
-<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100">
-    <rect x="0" y="0" width="43" height="17" fill="yellow"/>
-    <rect x="0" y="0" width="43" height="4" fill="rgb(127, 127, 0)"/>
-    <rect x="0" y="13" width="43" height="4" fill="rgb(127, 127, 0)"/>
-    <rect x="0" y="4" width="4" height="9" fill="rgb(63, 63, 0)"/>
-    <rect x="39" y="4" width="4" height="9" fill="rgb(63, 63, 0)"/>
-    <rect x="0" y="17" width="43" height="41" fill="yellow" />
-    <rect x="0" y="17" width="4" height="4" fill="brown" />
-    <rect x="20" y="17" width="4" height="4" fill="brown" />
-    <rect x="0" y="30" width="4" height="4" fill="brown" />
-    <rect x="20" y="30" width="4" height="4" fill="brown" />
-    <rect x="0" y="43" width="4" height="4" fill="brown" />
-    <rect x="20" y="43" width="4" height="4" fill="brown" />
-    <rect x="30" y="22" width="8" height="4" fill="blue" />
-    <rect x="30" y="30" width="8" height="4" fill="blue" />
-    <rect x="30" y="38" width="8" height="4" fill="blue" />
-    <rect x="43" y="16" width="17" height="43" fill="yellow"/>
-    <rect x="0" y="58" width="43" height="17" fill="yellow"/>
-    <rect x="0" y="58" width="4" height="4" fill="yellow"/>
-    <rect x="0" y="58" width="43" height="4" fill="rgb(127, 127, 0)"/>
-    <rect x="0" y="71" width="43" height="4" fill="rgb(127, 127, 0)"/>
-    <rect x="0" y="62" width="4" height="9" fill="rgb(63, 63, 0)"/>
-    <rect x="39" y="62" width="4" height="9" fill="rgb(63, 63, 0)"/>
-    <rect x="0" y="58" width="4" height="4" fill="rgb(31, 31, 0)"/>
-    <rect x="0" y="71" width="4" height="4" fill="rgb(31, 31, 0)"/>
-    <rect x="39" y="58" width="4" height="4" fill="rgb(31, 31, 0)"/>
-    <rect x="39" y="71" width="4" height="4" fill="rgb(31, 31, 0)"/>
-</svg>
+Imagen ilustrativa:
+
+![Armado](gabinete-atx/armado.svg)
+
+
+Render ilustrativo:
+
+![render](image.png)

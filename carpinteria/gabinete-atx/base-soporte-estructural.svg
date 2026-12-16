@@ -1,0 +1,11 @@
+<!-- Cara opuesta de la base: soportes estructurales de madera gruesa alrededor -->
+<svg xmlns="http://www.w3.org/2000/svg" width="43" height="49">
+    <!-- Base de madera flaca -->
+    <rect x="0" y="0" width="43" height="49" fill="yellow" />
+    <!-- Soportes laterales (4 x 49) -->
+    <rect x="0" y="0" width="4" height="49" fill="rgb(128, 128, 0)" />
+    <rect x="39" y="0" width="4" height="49" fill="rgb(128, 128, 0)" />
+    <!-- Soportes superior/inferior (35 x 4) -->
+    <rect x="4" y="0" width="35" height="4" fill="rgb(64, 64, 0)" />
+    <rect x="4" y="45" width="35" height="4" fill="rgb(64, 64, 0)" />
+</svg>
