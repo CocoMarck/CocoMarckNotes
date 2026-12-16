@@ -10,8 +10,8 @@
 - Medición en centímetros.
 
 ### Tipos de madera
-- Madera flaca: Grosor 1.2 mm.
-- Madera gruesa: Grosor 1.0 cm.
+- Madera flaca: Grosor $3.2 mm = 0.32cm$.
+- Madera gruesa: Grosor $1.0 cm$.
 
 ### Colores
 - Tonos verdes, placa base/motherboard.
@@ -160,7 +160,7 @@ Le integramos los SoporteLocoTipo1, y SoporteLocoTipo2:
     \text{= }
     17, (49+2) = 17, 51
     ```
-    > El ocho es el el grosor de la tablas base.
+    > El adicional es por el espacio del grosor de la tablas.
 
     Imagen ilustrativa:
 
@@ -172,9 +172,9 @@ Le integramos los SoporteLocoTipo1, y SoporteLocoTipo2:
 
 ### Agarrador de PCI thing
 - Dos cuadradosPCI `Vector2D`: $4, 4$
-- Una flacaPCI `Verctor2D`: $4, MaderaFlacaBase.y-1 = 4, 49-1 = 4, 48$
+- Una flacaPCI `Vector2D`: $4, MaderaFlacaBase.y-1 = 4, 49-1 = 4, 48$
 
-Cada cuadrado en MaderaFlacaNeedPatas, y MaderaFracaTecho De forma lateral se pone en los cuadros el flacaPCI. De tal forma que si se pone un puerto PCI, su braquet se pueda atornillar, con Pija tipo 1.
+Cada cuadrado en MaderaFlacaNeedPatas, y MaderaFlacaTecho De forma lateral se pone en los cuadros el flacaPCI. De tal forma que si se pone un puerto PCI, su braquet se pueda atornillar, con Pija tipo 1.
 
 
 ---
@@ -182,7 +182,7 @@ Cada cuadrado en MaderaFlacaNeedPatas, y MaderaFracaTecho De forma lateral se po
 ### Agarrador de fuente de poder
 - Dos flacaFuente `Vector2D`: $4, FuenteDePoder.z = 4, 15$
 
-Puestos con pijas tipo dos en MaderaFlacaNeedPatas de tal forma que se pueda atornillar la fuente de poder con pijas tipo 1.
+Puestos con pijas tipo 2 en MaderaFlacaNeedPatas de tal forma que se pueda atornillar la fuente de poder con pijas tipo 1.
 
 ---
 
@@ -201,9 +201,14 @@ Puestos con pijas tipo dos en MaderaFlacaNeedPatas de tal forma que se pueda ato
 
 ---
 
+## Agujeros
+- Para HW, agregar agujeros para tornillos de HW en MaderaFlacaFrontal, y en MaderaFlacaBase.
+
+---
+
 ## Armado
 
-Atornillar maderas con pijas tipo 2.
+1. Atornillar maderas con pijas tipo 2.
 
 Imagen ilustrativa:
 
