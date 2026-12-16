@@ -1,8 +1,26 @@
 ## Introducción
 Para este tutorial se recomiendan unas bases intermedias sobre uso de algun lenguaje de programación. Ejemplos: `python, gdscript, c#, java, jvscript`. Kotlin es simple.
 
-#### Namespace
-El namespace es like C languages. 
+#### Convenciones de Nombres (Naming)
+El naming es like Java. Predomuna el `camelCase` y `PascalCase`.
+* **Clases, Interfaces y Objetos (`PascalCase`):** Primera letra en mayúscula.
+  ```kotlin
+  class DispositivoMovil
+  data class InfoBateria(val nivel: Int)
+  ```
+* **Funciones, Variables y Parámetros (`camelCase`):** Primera letra en minúscula y cada palabra nueva en mayúscula.
+  ```kotlin
+  val nivelBateria = 85
+  fun calcularTiempoRestante(consumoActual: Int) { }
+  ```
+* **Constantes de tiempo de compilación (`UPPER_SNAKE_CASE`):** Todo en mayúsculas con guion bajo (solo para `const val` o valores estáticos inmutables).
+  ```kotlin
+  const val MAX_INTENTOS = 3
+  ```
+* **Paquetes (`lowercase`):** Siempre todo en minúsculas, sin guiones bajos ni mayúsculas.
+  ```kotlin
+  package com.usuario.miapp
+  ```
 
 ### Instalación
 > Instalación de aplicación enfocada en Debian 13.
@@ -26,10 +44,44 @@ export ANDROID_HOME=$HOME/Android/Sdk
 export PATH=$PATH:$ANDROID_HOME/cmdline-tools/latest/bin:$ANDROID_HOME/platform-tools
 ```
 
+> Para no reiniciar sesión para empezar a usarlo, recomiendo hacer los exports en la terminal donde piensas usar este sdk.
+
 #### 4. Acepta licencias e instala las plataformas necesarias
 ```bash
 sdkmanager --licenses
 sdkmanager "platform-tools" "platforms;android-34" "build-tools;34.0.0"
+```
+> Esto debe descargar `Android CLI`.
+
+**Ejemplo de output deseado:**
+```
+
+WARNING: The SDK Manager CLI tool (sdkmanager) is deprecated. Android CLI will be used instead.
+The 'android' binary can also be found in the cmdline-tools directory, and 'android sdk' is the replacement for 'sdkmanager'.
+To learn more about the Android CLI and how to use it, see the documentation (https://d.android.com/tools/agents/android-cli)
+
+Tip: For the best experience using Android CLI with agents, we strongly recommend running android init to install the necessary skills and resources.
+
+Downloading Android CLI...
+Unpacking embedded installation...
+
+Terms of Service and License Agreement for the Android Software Development Kit
+
+https://developer.android.com/studio/terms
+
+Google collects usage data for the Android CLI, such as commands, sub-commands, and flags used. This data does not include custom parameters or identifiable information. This information helps improve the tool and is collected in accordance with Google's Privacy Policy.
+
+https://policies.google.com/privacy
+
+Disable Android CLI metrics collection by using the --no-metrics flag.
+
+Tip: For the best experience using Android CLI with agents, we strongly recommend running android init to install the necessary skills and resources.
+...oogle.com/android/repository/platform-tools_r37.0.3-linux.zip [##########] 100% (   9.1 MB/   9.1 MB) ETA: ----- 
+...s://dl.google.com/android/repository/platform-34-ext7_r03.zip [##########] 100% (  60.3 MB/  60.3 MB) ETA: ----- 
+...://dl.google.com/android/repository/build-tools_r34-linux.zip [##########] 100% (  58.4 MB/  58.4 MB) ETA: ----- 
+Unzipping platform-tools... [###############################################] 100% (  21.8 MB/  21.8 MB) ETA: ----- 
+Unzipping platforms/android-34... [#########################################] 100% (  94.5 MB/  94.5 MB) ETA: ----- 
+Unzipping build-tools/34.0.0... [###########################################] 100% ( 150.1 MB/ 150.1 MB) ETA:
 ```
 
 ---
