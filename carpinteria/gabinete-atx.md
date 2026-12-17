@@ -122,7 +122,7 @@ Le integramos los SoporteLocoTipo1, y SoporteLocoTipo2:
 
 
 #### Patas 
-- `Vector2D`: $4 \cdot 4$
+- `Vector2D`: $4, 4$
 
 Estas irán en las esquinas de MaderaConPatas, van encima de los soportes locos:
 
