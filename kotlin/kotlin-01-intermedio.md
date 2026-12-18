@@ -33,3 +33,20 @@ fun main() {
 
 #### 3. Clases e interfaces
 Una interfaz define qué deba saber hacer una clase. Para heredar de una clase, esta debe marcarse como `open`.
+```kotlin
+interface Encendible {
+    fun encender(): String }
+
+open class Dispositivo(val marca: String)
+
+class Celular(marca: String) : Dispositivo(marca), Encendible {
+    override fun encender() = "$marca encendido" }
+
+fun main() {
+    println(Celular("Moto").encender()) }
+```
+
+#### 4. Sealed class
+Sirve para representar un conjunto cerrado de casos. El compilador comprueba que `when` los cubra todos, así que no necesitas `else`.
+```kotlin
+```
