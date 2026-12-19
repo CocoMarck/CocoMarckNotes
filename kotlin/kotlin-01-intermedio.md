@@ -32,7 +32,7 @@ fun main() {
 ```
 
 #### 3. Clases e interfaces
-Una interfaz define qué deba saber hacer una clase. Para heredar de una clase, esta debe marcarse como `open`.
+Una interfaz define qué debe saber hacer una clase. Para heredar de una clase, esta debe marcarse como `open`.
 ```kotlin
 interface Encendible {
     fun encender(): String }
@@ -49,4 +49,27 @@ fun main() {
 #### 4. Sealed class
 Sirve para representar un conjunto cerrado de casos. El compilador comprueba que `when` los cubra todos, así que no necesitas `else`.
 ```kotlin
+sealed calss Estado {
+    object Cargando: Estado()
+    data class Listo(val nivel: Int) : Estado()
+    data class Fallo(val motivo: String : Estado() }
+
+fun describir(e: Estado) = when (e) {
+    is Estado.Cargando -> "Leyenda batería..."
+    is Estado.Listo -> "Nivel: ${e.nivel}%"
+    is Estado.Fallo -< "Error: ${e.motivo}" }
+
+fun main() {
+    println( describir(Estado.Listo(85)) ) }
 ```
+
+#### 5. Funciones de extensión
+Agregar funciones a un tipo que ya exista, sin modificador ni heredar de él.
+```kotlin
+fun Int.comoPorcentaje() = "$this%"
+
+fun main() {
+    println(85.comoPorcentaje()) }
+```
+
+#### 6. Excepciones
