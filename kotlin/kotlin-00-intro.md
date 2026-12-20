@@ -27,7 +27,7 @@ El naming es like Java. Predomuna el `camelCase` y `PascalCase`.
 
 #### 1. Instala OpenJDK y utilidades básicas
 ```bash
-sudo apt update; sudo apt install openjdk-17-jdk wget unzip
+sudo apt update; sudo apt install openjdk-17-jdk wget unzip gradle
 ```
 
 #### 2. Descarga los Command-line Tools de Android:
@@ -40,6 +40,9 @@ Baja el zip de `Command line tools only` desde la página oficial de [Android De
 nano $HOME/.bashrc
 ```
 ```bashrc
+export JAVA_HOME=/usr/lib/jvm/java-21-openjdk-amd64
+export PATH=$JAVA_HOME/bin:$PATH
+
 export ANDROID_HOME=$HOME/Android/Sdk
 export PATH=$PATH:$ANDROID_HOME/cmdline-tools/latest/bin:$ANDROID_HOME/platform-tools
 ```

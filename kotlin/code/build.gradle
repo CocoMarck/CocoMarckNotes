@@ -1,0 +1,44 @@
+apply plugin: 'base'
+
+ext {
+    introSource = '00_intro.kt'
+    intermedioSource = '01_intermedio.kt'
+    introJar = file('00_intro.jar')
+    intermedioJar = file('01_intermedio.jar')
+}
+
+defaultTasks 'build'
+
+task compileIntro(type: Exec) {
+    inputs.file introSource
+    outputs.file introJar
+    workingDir projectDir
+    commandLine 'kotlinc', introSource, '-include-runtime', '-d', introJar.absolutePath
+}
+
+task compileIntermedio(type: Exec) {
+    inputs.file intermedioSource
+    outputs.file intermedioJar
+    workingDir projectDir
+    commandLine 'kotlinc', intermedioSource, '-include-runtime', '-d', intermedioJar.absolutePath
+}
+
+task runIntro(type: JavaExec) {
+    dependsOn compileIntro
+    classpath = files(introJar)
+    main = 'intro._00_introKt'
+}
+
+task runIntermedio(type: JavaExec) {
+    dependsOn compileIntermedio
+    classpath = files(intermedioJar)
+    main = 'intermedio._01_intermedioKt'
+}
+
+task runAll(dependsOn: ['runIntro', 'runIntermedio'])
+
+build.dependsOn compileIntro, compileIntermedio
+
+clean {
+    delete introJar, intermedioJar
+}

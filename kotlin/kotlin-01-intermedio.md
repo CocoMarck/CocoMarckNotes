@@ -73,3 +73,16 @@ fun main() {
 ```
 
 #### 6. Excepciones
+En Kotlin `try` también devuelve un valor. Para conversiones simples suele bastar una función `OnNull` con el operador Elvis.
+```kotlin
+func main() {
+    val a = try {
+        "abc".ToInt() 
+    } catch (e: NumberFormatException) {
+        0
+    }
+
+    val b = "abc".toIntOrNull() ?: 0
+    println("$a $b") // 0 0
+}
+```
