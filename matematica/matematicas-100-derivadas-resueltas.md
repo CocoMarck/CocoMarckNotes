@@ -1370,6 +1370,17 @@ y' = \frac{
 ```
 Simplificamos. Recordamos $sen^2(x) + cos^2(x) = 1$
 
+```math
+\text{= }
+\frac{
+    1 -sen^2(x) + 2 \cdot sen^2(x) }{
+    2 \cdot cos^3(x)} = 
+\frac{
+    1 + sen^2(x) }{
+    2 \cdot cos^3(x)}     
+```
+Resultado: La derivada de "y" es uno mas seno cuadrado de "x", sobre dos coseno cubo de "x".
+
 #### Contexto de soluciones
 - Contexto 1
 ```math
@@ -1431,3 +1442,32 @@ Sacamos factor común al coseno y al dos.
 - **La derivada del coseno es igual a menos seno**: $[cos(x)]' = -sen(x)$ 
 
 - $sen^2(x) + cos^2(x) = 1$
+
+- $cos^2(x) = 1 - sen^2(x)$
+
+---
+
+## Ejercicio 98
+```math
+y = ln^3(x)
+```
+
+Derivar logaritmo neperiano cubo de "x". ¡Que interesante!.
+
+```math
+y' = 3 \cdot ln^{3-1}(x) \cdot (x)' \cdot \cdot (ln(x))'
+= 3 \cdot ln^{2}(x) \cdot (1 \cdot x^{1-1}) \cdot \frac{1}{x}
+```
+```math
+\text{= }
+3 \cdot ln^{2}(x) \cdot \frac{1}{x} =
+ln^{2}(x) \cdot \frac{3}{x}
+```
+Con regla de la potencia, regla de la cadena, y derivación de neperiano.
+
+### Reglas aplicadas
+- **Regla de la cadena**:
+    $y = f(g(x)) {\text{; }} y' = f'[g(x)] \cdot g'(x)$
+- **Regla de la potencia**: 
+    $y = ax^b \text{; } y' = a \cdot bx^{b-1}$
+- **Como derivar logaritmo neperiano**: $ln'(x) = \frac{1}{x}$
