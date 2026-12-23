@@ -1465,9 +1465,76 @@ ln^{2}(x) \cdot \frac{3}{x}
 ```
 Con regla de la potencia, regla de la cadena, y derivación de neperiano.
 
+¡Ejercicio completado!, resultado: derivada de "y" es logaritmo neperiano al cuadrado de "x" por tres sobre "x".
+
 ### Reglas aplicadas
 - **Regla de la cadena**:
     $y = f(g(x)) {\text{; }} y' = f'[g(x)] \cdot g'(x)$
 - **Regla de la potencia**: 
     $y = ax^b \text{; } y' = a \cdot bx^{b-1}$
 - **Como derivar logaritmo neperiano**: $ln'(x) = \frac{1}{x}$
+
+---
+
+## Ejercicio 99
+```math
+y = sen{\sqrt{1 -2^x}}
+```
+```math
+y' =
+cos{ \sqrt{1 -2^x} } \cdot [ (1 -2^x)^{\frac{1}{2}} ]' =
+```
+```math
+\text{= }
+cos{ \sqrt{1 -2^x} } \cdot [
+    \frac{-2^{x} \cdot ln(2)}{2 \cdot \sqrt{1 -2^x}} ]
+```
+
+### Contexto de soluciones
+Usando la regla del exponente:
+```math
+(1 -2^x)' = 0 -(2^{x} \cdot ln(2) \cdot 1) =
+-2^{x} \cdot ln(2)
+```
+
+Usando la regla de la cadena:
+```math
+([1 -2^x)^{\frac{1}{2}})' = 
+\frac{1}{2} \cdot (1 -2^x)^{\frac{1}{2} -1} \cdot (1 -2^x)' 
+```
+```math
+\text{= }
+\frac{1}{2} \cdot (1 -2^x)^{-\frac{1}{2}} \cdot (-2^{x} \cdot ln(2))
+```
+```math
+\text{= }
+\frac{1}{2} \cdot \frac{-2^{x} \cdot ln(2)}{\sqrt{1 -2^x}} =
+\frac{-2^{x} \cdot ln(2)}{2 \cdot \sqrt{1 -2^x}} 
+```
+
+Simplificando:
+```math
+(1 -2^x)^{-\frac{1}{2}} \cdot (-2^{x} \cdot ln(2)) =
+\frac{1}{(1 -2^x)^{\frac{1}{2}}} \cdot (-2^{x} \cdot ln(2)) 
+```
+```math
+\text{= }
+\frac{
+    -2^{x} \cdot ln(2)}{
+    \sqrt{1 -2^x}
+} 
+```
+
+Usamos la regla de la cadena: Derivada de seno, pos coseno. Raíz de "x", es lo mismo que "x" elevado a un medio, por lo que podemos usar la regla de la potencia.
+
+### Reglas aplicadas
+- **Regla de la potencia**: 
+    $y = ax^b \text{; } y' = a \cdot bx^{b-1}$
+- **Como derivar seno**: 
+    $(sen{x})' = cos{x}$
+- **Regla de la cadena**:
+    $y = f(g(x)) {\text{; }} y' = f'[g(x)] \cdot g'(x)$
+- **Regla de derivación de la función exponencial (cuando el exponente no es constante)**:
+    $(a^x)' = a^x \cdot ln(a)$
+- **Recuerda que raíz cuadrada de "x", es lo mismo que "x" elevado a un medio**
+- **Regla del exponente negativo**: $\dfrac{x^{-y}}{1} = \dfrac{1}{x^{y}}$. Eso si, preferiblemente se usa bajo: `x != 0; y != 0`
