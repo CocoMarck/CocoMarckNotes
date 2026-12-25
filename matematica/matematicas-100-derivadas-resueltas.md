@@ -1487,8 +1487,18 @@ cos{ \sqrt{1 -2^x} } \cdot [ (1 -2^x)^{\frac{1}{2}} ]' =
 ```math
 \text{= }
 cos{ \sqrt{1 -2^x} } \cdot [
-    \frac{-2^{x} \cdot ln(2)}{2 \cdot \sqrt{1 -2^x}} ]
+    \frac{-2^{x} \cdot ln(2)}{2 \cdot \sqrt{1 -2^x}} ] =
+\frac{cos{ \sqrt{1 -2^x} } \cdot -2^{x} \cdot ln(2)}{2 \cdot \sqrt{1 -2^x}}
 ```
+```math
+\text{= }
+\frac{ln(2)}{2} \cdot \frac{cos{ \sqrt{1 -2^x} } \cdot -2^{x} }{\sqrt{1 -2^x}}
+```
+Sacamos las constantes.
+
+Resultado: La derivada de "y" es neperiano de dos sobre dos, por fracción; coseno de raíz de uno menos dos elevado a "x", por menos dos "x", sobre raíz de uno menos dos "x" elevado a "x".
+
+**LISTO. ¡Terminado!**
 
 ### Contexto de soluciones
 Usando la regla del exponente:
