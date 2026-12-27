@@ -1,11 +1,46 @@
 # Desintalar con: `grep -vE '^#|^$' debian13-apt-remove-apps.txt | xargs sudo apt purge -y`
 
-# KDE Plasma | Email
+# KDE Plasma
 kmail
 kaddressbook
-
-# KDE PLasma | Navegador web; file manager
 konqueror
+kfind
+plasma-runners-addons
+dolphin
+ark
+gwenview
+kate
+kwrite
+kwalletmanager
+kdeconnect
+akregator
+partitionmanager
+dragonplayer
+sweeper
+kmouth
+korganizer
+okular
+plasma-discover
+kontrast
+
+# XFCE4
+thunar
+
+# GNOME
+gnome-software
+
+# Otros
+uxterm
+xterm
+foot
+qsynth
+kile
+texdoctk
+zynaddsubfx
+xiterm+thai
+texlive-base
+qjackctl
+blackbox-terminal
 
 # Dict
 goldendict-ng
@@ -15,17 +50,8 @@ kasumi
 juk
 audacious
 
-# KDE Plasma | Video
-dragonplayer
-
-# KDE Plasma | Limpiador
-sweeper
-
 # Desarrollo
 idle-python3.13
-
-# Terminales locas
-xiterm+thai
 
 # Teclado
 mozc-data
@@ -33,6 +59,5 @@ mozc-server
 uim
 anthy
 
-
-# Calculadora que no me guta
+# Calculadora que no me gusta
 kcalc

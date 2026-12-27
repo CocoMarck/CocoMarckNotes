@@ -1,0 +1,4 @@
+sddm
+sddm-theme-breeze
+sddm-theme-debian-breeze
+sddm-theme-debian-elarun

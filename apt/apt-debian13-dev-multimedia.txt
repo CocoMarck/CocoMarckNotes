@@ -1,7 +1,11 @@
 # Desarrollo Multimedia
-gimp
-blender
+# Instalados con flatpak: gimp, blender, lmms
 audacity
-lmms
 ffmpeg
 gnome-sound-recorder
+
+# Midi
+timidity
+pipewire-alsa
+pipewire-jack
+pipewire-pulse

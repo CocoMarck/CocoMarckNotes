@@ -35,6 +35,7 @@ com.kgurgul.cpuinfo
 # Package Mangager
 app.pwhs.universalinstaller
 com.aurora.store
+com.smartpack.packagemanager
 
 # GUI
 de.markusfisch.android.pielauncher

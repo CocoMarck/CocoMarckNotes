@@ -1,0 +1,18 @@
+sway --no-install-recommends
+swayidle 
+swaylock
+sway-backgrounds 
+swaybg 
+sway-notification-center
+
+wmenu
+wl-clipboard 
+xdg-desktop-portal-wlr
+
+# Cambiar brillo de pantalla
+brightnessctl
+
+# Network Wifi, Bluetooth, Ethernet
+network-manager-gnome
+blueman 
+

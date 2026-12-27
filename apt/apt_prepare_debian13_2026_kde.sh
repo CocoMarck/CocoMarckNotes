@@ -1,6 +1,6 @@
 #!/bin/bash
 
-# Preparar apps para KDE desktop. 2026.
+# Preparar apps para KDE desktop. 2026. Moverse a esta carpeta.
 # Uso ./apt_prepare_debian13_2026_kde.sh ../prepare_dispositive.sh
 # Donde esta el script que obtiene names de un txt. Ordenados; nombre de package por cada linea.
 
@@ -21,7 +21,8 @@ install_apps_paths=(
     "$SCRIPT_DIR/apt-debian13-chromium.txt"
     "$SCRIPT_DIR/apt-debian13-mesa-and-vulkan.txt"
     "$SCRIPT_DIR/apt-debian13-libreoffice.txt"
-    "$SCRIPT_DIR/apt-debian13-essential-kde.txt"
+    "$SCRIPT_DIR/apt-debian13-de-kde.txt"
+    "$SCRIPT_DIR/apt-debian13-login-sddm.txt"
 
     # Code dev
     "$SCRIPT_DIR/apt-debian13-sql-php-apache.txt"
@@ -29,7 +30,6 @@ install_apps_paths=(
     "$SCRIPT_DIR/apt-debian13-dev-java.txt"
     
     # Multimedia dev
-    "$SCRIPT_DIR/apt-debian13-dev-midi.txt"
     "$SCRIPT_DIR/apt-debian13-dev-multimedia.txt"
 
     # Games
@@ -51,13 +51,10 @@ echo $PREPARE_DISPOSITIVE_SCRIPT
 sudo dpkg --add-architecture i386
 sudo apt update
 work
+
+# Clean
 sudo apt autoremove -y; sudo apt clean;
 
-
-
-
-
-
-
-
+# Login
+sudo systemctl enable --now sddm
 

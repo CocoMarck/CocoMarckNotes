@@ -1,0 +1,3 @@
+# Iconos
+com.froxot.cuscon.foss
+com.donnnno.arcticons.you

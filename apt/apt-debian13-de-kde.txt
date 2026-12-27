@@ -1,8 +1,15 @@
 # KDE aparence, mejor integracion
 
+task-kde-desktop
+
 # Dependencias
-libadwaitaqt6-dev
+libadwaitaqt6-1
 libadwaitaqt1
+libkpipewire-data
+pipewire-bin
+xdg-desktop-portal
+xdg-desktop-portal-gtk
+xdg-desktop-portal-kde
 
 # Iconos y temas
 adwaita-qt
@@ -14,7 +21,4 @@ kwin-decoration-oxygen
 arc-kde
 oxygen-icon-theme
 numix-icon-theme-circle
-
-# Calculadora
-qalculate-qt
 

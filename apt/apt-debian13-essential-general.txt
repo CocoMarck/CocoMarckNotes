@@ -4,8 +4,7 @@
 # El `-y` es para que decir que si a todo.
 # Agregar compatibilidad con x86, y repos no libres. `sudo dpkg --add-architecture i386`
 
-
-
+kmenuedit
 
 # Proyectos open source, el git para los clone jejej
 git
@@ -24,13 +23,20 @@ mangohud:i386
 mangohud
 cpu-x
 baobab
+plasma-systemmonitor
+
+# Utilidades: Calculadora, Launcher, Gestor de archivos, Terminal
+qalculate-qt
+fuzzel
+dolphin
+l3afpad
+konsole
 
 # Torrents
 transmission
 
 # Almacenamiento
 gparted
-
 
 # Texto Emojis
 fonts-recommended
@@ -44,7 +50,6 @@ fonts-noto-mono
 # Texto Microsoft Windows fonts
 ttf-mscorefonts-installer
 
-
 # Video
 haruna
 
@@ -55,22 +60,26 @@ gstreamer1.0-plugins-good
 gstreamer1.0-plugins-bad
 gstreamer1.0-plugins-ugly
 
+# Imagen
+eog
 
 # Limpiador
 bleachbit
 
-
 # Compresor | Comprimir
 p7zip-full
 p7zip-rar
+7zip-standalone
 unrar
-
+xarchiver
 
 # Lenguaje
 task-spanish
 task-spanish-desktop
 manpages-es
 
+# PDF
+atril
 
-# Calculadora
-qalculate-qt
+# Screenshot
+kde-spectacle
