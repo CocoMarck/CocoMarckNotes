@@ -58,6 +58,10 @@ if [[ $gapps_dependencies == true ]]; then
     echo GAPPS dependencies
     $instruction_get_apps "adb shell cmd package install-existing" ./android-play-store-dependencies.txt
     $instruction_get_apps "adb shell pm enable" ./android-play-store-dependencies.txt
+
+    echo Restrict GAPPS...
+    adb shell cmd appops set com.android.vending RUN_ANY_IN_BACKGROUND ignore
+    adb shell cmd appops set com.google.android.gm RUN_ANY_IN_BACKGROUND ignore
 else
     echo Remove GAPPS dependencies
     $instruction_get_apps "adb shell pm uninstall -k --user 0" ./android-play-store-dependencies.txt
@@ -68,6 +72,10 @@ if [[ $facebook_dependencies == true ]]; then
     echo Facebook dependencies...
     $instruction_get_apps "adb shell cmd package install-existing" ./android-facebook-dependencies.txt 
     $instruction_get_apps "adb shell pm enable" ./android-facebook-dependencies.txt
+
+    echo Restrict Facebook...
+    adb shell cmd appops set com.facebook.system RUN_ANY_IN_BACKGROUND ignore
+    adb shell cmd appops set com.facebook.katana RUN_ANY_IN_BACKGROUND ignore
 else
     echo Remove facebook dependencies
     $instruction_get_apps "adb shell pm uninstall -k --user 0" ./android-facebook-dependencies.txt 
@@ -85,9 +93,9 @@ fi
 
 if [[ $low_anims == true ]]; then
     echo Change anims...
-    adb shell settings put global window_animation_scale 0.2
-    adb shell settings put global transition_animation_scale 0.2
-    adb shell settings put global animator_duration_scale 0.5
+    adb shell settings put global window_animation_scale 0.1
+    adb shell settings put global transition_animation_scale 0.1
+    adb shell settings put global animator_duration_scale 0.3
 else
     adb shell settings put global window_animation_scale 1.0
     adb shell settings put global transition_animation_scale 1.0

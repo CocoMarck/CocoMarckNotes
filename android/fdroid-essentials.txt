@@ -33,6 +33,7 @@ com.maxistar.textpad
 com.kgurgul.cpuinfo
 
 # Package Mangager
+org.fdroid.fdroid
 app.pwhs.universalinstaller
 com.aurora.store
 com.smartpack.packagemanager
